@@ -2,6 +2,7 @@ import { createBrowserRouter } from 'react-router'
 import { ActivityPage } from '../features/activity/ActivityPage'
 import { LoginPage } from '../features/auth/LoginPage'
 import { RequireAdmin } from '../features/auth/RequireAdmin'
+import { ReportsPage } from '../features/reports/ReportsPage'
 import { DashboardPage } from '../features/dashboard/DashboardPage'
 import { TeamDetailPage } from '../features/teams/TeamDetailPage'
 import { TeamsPage } from '../features/teams/TeamsPage'
@@ -27,6 +28,7 @@ export const router = createBrowserRouter([
           { path: 'usuarios', element: <UsersPage /> },
           { path: 'usuarios/:userId', element: <UserDetailPage /> },
           { path: 'atividade', element: <ActivityPage /> },
+          { path: 'denuncias', element: <ReportsPage /> },
           { path: '*', element: <NotFoundPage /> },
         ],
       },

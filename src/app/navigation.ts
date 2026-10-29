@@ -1,4 +1,4 @@
-import { Activity, CircleUser, LayoutDashboard, Users, type LucideIcon } from 'lucide-react'
+import { Activity, CircleUser, Flag, LayoutDashboard, Users, type LucideIcon } from 'lucide-react'
 
 export interface NavItem {
   to: string
@@ -11,4 +11,5 @@ export const navItems: NavItem[] = [
   { to: '/equipes', label: 'Equipes', icon: Users },
   { to: '/usuarios', label: 'Usuários', icon: CircleUser },
   { to: '/atividade', label: 'Atividade', icon: Activity },
+  { to: '/denuncias', label: 'Denúncias', icon: Flag },
 ]
