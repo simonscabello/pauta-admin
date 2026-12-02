@@ -2,7 +2,6 @@ import {
   CalendarCheck,
   CalendarPlus,
   Link2,
-  MessageCircle,
   Music,
   ThumbsDown,
   ThumbsUp,
@@ -28,7 +27,6 @@ const ICON: Record<ActivityType, LucideIcon> = {
   SUGGESTION_DECLINED: ThumbsDown,
   TEAM_EVENT_CREATED: CalendarPlus,
   INVITE_CREATED: Link2,
-  WHATSAPP_LINKED: MessageCircle,
 }
 
 /// A linha do tempo, do mais recente para o mais antigo, com "Carregar mais".
@@ -175,7 +173,6 @@ function describe(item: ActivityItem): ReactNode {
       )
     case 'SUGGESTION_ACCEPTED':
     case 'SUGGESTION_DECLINED':
-    case 'WHATSAPP_LINKED':
       return team
   }
 }

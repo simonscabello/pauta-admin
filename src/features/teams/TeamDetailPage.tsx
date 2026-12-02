@@ -1,4 +1,4 @@
-import { CalendarClock, MessageCircle } from 'lucide-react'
+import { CalendarClock } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { Link, useLocation, useParams } from 'react-router'
 import { BackLink } from '../../components/BackLink'
@@ -219,17 +219,6 @@ function TeamDetail({ data, back }: { data: AdminTeamDetail; back: ReactNode }) 
                 <div>
                   <p className="text-ink">Grade de cultos</p>
                   <p className="text-muted">{gridSummary(data.serviceGrid)}</p>
-                </div>
-              </div>
-              <div className="flex gap-2">
-                <MessageCircle aria-hidden className="mt-0.5 size-4 shrink-0 text-muted" />
-                <div>
-                  <p className="text-ink">Grupo do WhatsApp</p>
-                  <p className="text-muted">
-                    {data.whatsAppLinkedAt
-                      ? `Vinculado em ${formatDate(data.whatsAppLinkedAt, tz)}`
-                      : 'Não vinculado'}
-                  </p>
                 </div>
               </div>
             </div>

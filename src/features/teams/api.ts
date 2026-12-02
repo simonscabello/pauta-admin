@@ -75,7 +75,6 @@ export interface AdminTeamDetail {
   repertoire: { active: number; archived: number; learning: number; playedRecent: number }
   suggestions: { pending: number; accepted: number; declined: number }
   serviceGrid: { label: string; weekday: number; startMinutes: number }[]
-  whatsAppLinkedAt: string | null
   recentWindowDays: number
 }
 

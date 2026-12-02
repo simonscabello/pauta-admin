@@ -13,7 +13,6 @@ export const ACTIVITY_TYPES = [
   'SUGGESTION_DECLINED',
   'TEAM_EVENT_CREATED',
   'INVITE_CREATED',
-  'WHATSAPP_LINKED',
 ] as const
 export type ActivityType = (typeof ACTIVITY_TYPES)[number]
 
@@ -28,7 +27,6 @@ export const ACTIVITY_LABEL: Record<ActivityType, string> = {
   SUGGESTION_DECLINED: 'Sugestão recusada',
   TEAM_EVENT_CREATED: 'Evento marcado',
   INVITE_CREATED: 'Convite gerado',
-  WHATSAPP_LINKED: 'Grupo do WhatsApp vinculado',
 }
 
 /// Uma linha de `GET /admin/activity`, montada pela API a partir de datas que

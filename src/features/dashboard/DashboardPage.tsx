@@ -103,7 +103,6 @@ function Dashboard({ data }: { data: AdminOverview }) {
                     ],
                     ['Integrantes cadastrados sem conta', formatNumber(totals.memberships.withoutAccount)],
                     ['Contas sem equipe', formatNumber(totals.usersWithoutTeam)],
-                    ['Equipes com grupo do WhatsApp vinculado', ofTeams(data.teamsWithWhatsApp)],
                   ]}
                 />
               </Panel>

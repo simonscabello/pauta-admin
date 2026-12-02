@@ -27,7 +27,6 @@ export interface AdminOverview {
     teamsWithPublishedSchedule: number
   }
   teamsWithUpcomingPublished: number
-  teamsWithWhatsApp: number
   teamsCreatedByMonth: { month: string; count: number; partial: boolean }[]
   attention: {
     noSchedules: TeamCount
